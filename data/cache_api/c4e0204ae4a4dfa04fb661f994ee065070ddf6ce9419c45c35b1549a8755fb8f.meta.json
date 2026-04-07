@@ -1,0 +1,9 @@
+{
+  "saved_at_utc": "2026-03-16T17:13:18.860671+00:00",
+  "url": "https://api.jolpi.ca/ergast/f1/2025/1/drivers/russell/laps.json",
+  "params": {
+    "limit": 5000,
+    "offset": 0
+  },
+  "status": 200
+}

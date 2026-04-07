@@ -1,0 +1,33 @@
+{
+  "decision_id": "decision_20260320T163018Z",
+  "dataset_id": "ds_2026_2_hamilton_20260320T163006Z_7d646efb5531",
+  "model_version": "model_random_forest_20260320T163013Z",
+  "sim_version": "sim_mc_20260320T163018Z",
+  "recommended_strategy": "S1_one_stop_optimized",
+  "decision_rule": "score = p50 + alpha*(p90-p50) [nominal scenario]",
+  "alpha": 0.35,
+  "best_pit_lap_one_stop": 24,
+  "top3": [
+    {
+      "strategy": "S1_one_stop_optimized",
+      "mean": 4278.723785070841,
+      "std": 6.261828431446995,
+      "p50": 4276.885011149925,
+      "p90": 4292.480101842842,
+      "min": 4268.468349936405,
+      "max": 4303.828713834071,
+      "score": 4282.343292892446
+    },
+    {
+      "strategy": "S2_two_stop",
+      "mean": 4300.2118887166125,
+      "std": 6.377231467186012,
+      "p50": 4298.453876179984,
+      "p90": 4313.70373146331,
+      "min": 4288.813757113366,
+      "max": 4325.641843049946,
+      "score": 4303.791325529148
+    }
+  ],
+  "created_at_utc": "2026-03-20T16:30:19.302905+00:00"
+}

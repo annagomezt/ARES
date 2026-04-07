@@ -1,0 +1,31 @@
+{
+  "dataset_id": "ds_2026_2_hamilton_20260320T163006Z_7d646efb5531",
+  "created_at_utc": "2026-03-20T16:30:08.908590+00:00",
+  "source": {
+    "service": "jolpica-f1 (Ergast-compatible)",
+    "base_url": "https://api.jolpi.ca/ergast/f1",
+    "endpoints": {
+      "laps": "https://api.jolpi.ca/ergast/f1/2026/2/drivers/hamilton/laps.json",
+      "pitstops": "https://api.jolpi.ca/ergast/f1/2026/2/drivers/hamilton/pitstops.json"
+    }
+  },
+  "parameters": {
+    "season": 2026,
+    "round": 2,
+    "driver_id": "hamilton"
+  },
+  "raw_files": {
+    "laps_json": "laps.json",
+    "pitstops_json": "pitstops.json"
+  },
+  "raw_summary": {
+    "laps_races_found": 1,
+    "pitstops_races_found": 1,
+    "laps_count": 56,
+    "pitstops_count": 1
+  },
+  "notes": [
+    "Raw data stored without transformation for auditability.",
+    "Further processing will be stored under data/processed/<dataset_id>/"
+  ]
+}

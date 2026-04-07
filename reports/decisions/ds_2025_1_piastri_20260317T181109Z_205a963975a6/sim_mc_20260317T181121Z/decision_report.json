@@ -1,0 +1,33 @@
+{
+  "decision_id": "decision_20260317T181121Z",
+  "dataset_id": "ds_2025_1_piastri_20260317T181109Z_205a963975a6",
+  "model_version": "model_random_forest_20260317T181116Z",
+  "sim_version": "sim_mc_20260317T181121Z",
+  "recommended_strategy": "S1_one_stop_optimized",
+  "decision_rule": "score = p50 + alpha*(p90-p50) [nominal scenario]",
+  "alpha": 0.35,
+  "best_pit_lap_one_stop": 43,
+  "top3": [
+    {
+      "strategy": "S1_one_stop_optimized",
+      "mean": 3605.2441371391146,
+      "std": 102.41407890222804,
+      "p50": 3602.184410594342,
+      "p90": 3738.027507619648,
+      "min": 3167.0141855231273,
+      "max": 4029.2580953658794,
+      "score": 3649.729494553199
+    },
+    {
+      "strategy": "S2_two_stop",
+      "mean": 3627.213000114643,
+      "std": 101.7527938351482,
+      "p50": 3624.884107185113,
+      "p90": 3758.4573996457257,
+      "min": 3281.611443964452,
+      "max": 4077.486169760072,
+      "score": 3671.6347595463276
+    }
+  ],
+  "created_at_utc": "2026-03-17T18:11:23.245832+00:00"
+}

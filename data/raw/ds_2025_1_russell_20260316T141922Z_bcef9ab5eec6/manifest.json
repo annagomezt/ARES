@@ -1,0 +1,31 @@
+{
+  "dataset_id": "ds_2025_1_russell_20260316T141922Z_bcef9ab5eec6",
+  "created_at_utc": "2026-03-16T14:19:24.979023+00:00",
+  "source": {
+    "service": "jolpica-f1 (Ergast-compatible)",
+    "base_url": "https://api.jolpi.ca/ergast/f1",
+    "endpoints": {
+      "laps": "https://api.jolpi.ca/ergast/f1/2025/1/drivers/russell/laps.json",
+      "pitstops": "https://api.jolpi.ca/ergast/f1/2025/1/drivers/russell/pitstops.json"
+    }
+  },
+  "parameters": {
+    "season": 2025,
+    "round": 1,
+    "driver_id": "russell"
+  },
+  "raw_files": {
+    "laps_json": "laps.json",
+    "pitstops_json": "pitstops.json"
+  },
+  "raw_summary": {
+    "laps_races_found": 1,
+    "pitstops_races_found": 1,
+    "laps_count": 57,
+    "pitstops_count": 5
+  },
+  "notes": [
+    "Raw data stored without transformation for auditability.",
+    "Further processing will be stored under data/processed/<dataset_id>/"
+  ]
+}

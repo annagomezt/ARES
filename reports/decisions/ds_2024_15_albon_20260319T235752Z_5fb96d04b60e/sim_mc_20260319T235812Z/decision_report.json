@@ -1,0 +1,33 @@
+{
+  "decision_id": "decision_20260319T235812Z",
+  "dataset_id": "ds_2024_15_albon_20260319T235752Z_5fb96d04b60e",
+  "model_version": "model_random_forest_20260319T235806Z",
+  "sim_version": "sim_mc_20260319T235812Z",
+  "recommended_strategy": "S1_one_stop_optimized",
+  "decision_rule": "score = p50 + alpha*(p90-p50) [nominal scenario]",
+  "alpha": 0.35,
+  "best_pit_lap_one_stop": 50,
+  "top3": [
+    {
+      "strategy": "S1_one_stop_optimized",
+      "mean": 4278.627235899089,
+      "std": 6.990900992404346,
+      "p50": 4277.240479392103,
+      "p90": 4290.425430068036,
+      "min": 4257.871074157302,
+      "max": 4306.458156901169,
+      "score": 4281.855212128679
+    },
+    {
+      "strategy": "S2_two_stop",
+      "mean": 4300.193268919365,
+      "std": 7.096852581368728,
+      "p50": 4298.810073661879,
+      "p90": 4311.897042304686,
+      "min": 4282.381748870932,
+      "max": 4332.231222347439,
+      "score": 4303.390512686861
+    }
+  ],
+  "created_at_utc": "2026-03-19T23:58:14.203502+00:00"
+}

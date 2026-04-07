@@ -1,0 +1,52 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/7/drivers/piastri/pitstops.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "2",
+    "RaceTable": {
+      "season": "2025",
+      "round": "7",
+      "driverId": "piastri",
+      "Races": [
+        {
+          "season": "2025",
+          "round": "7",
+          "url": "https://en.wikipedia.org/wiki/2025_Emilia_Romagna_Grand_Prix",
+          "raceName": "Emilia Romagna Grand Prix",
+          "Circuit": {
+            "circuitId": "imola",
+            "url": "https://en.wikipedia.org/wiki/Imola_Circuit",
+            "circuitName": "Autodromo Enzo e Dino Ferrari",
+            "Location": {
+              "lat": "44.3439",
+              "long": "11.7167",
+              "locality": "Imola",
+              "country": "Italy"
+            }
+          },
+          "date": "2025-05-18",
+          "time": "13:00:00Z",
+          "PitStops": [
+            {
+              "driverId": "piastri",
+              "lap": "13",
+              "stop": "1",
+              "time": "15:21:14",
+              "duration": "30.973"
+            },
+            {
+              "driverId": "piastri",
+              "lap": "30",
+              "stop": "2",
+              "time": "15:45:35",
+              "duration": "30.609"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

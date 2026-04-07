@@ -1,0 +1,45 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/5/drivers/hamilton/pitstops.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "1",
+    "RaceTable": {
+      "season": "2025",
+      "round": "5",
+      "driverId": "hamilton",
+      "Races": [
+        {
+          "season": "2025",
+          "round": "5",
+          "url": "https://en.wikipedia.org/wiki/2025_Saudi_Arabian_Grand_Prix",
+          "raceName": "Saudi Arabian Grand Prix",
+          "Circuit": {
+            "circuitId": "jeddah",
+            "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit",
+            "circuitName": "Jeddah Corniche Circuit",
+            "Location": {
+              "lat": "21.6319",
+              "long": "39.1044",
+              "locality": "Jeddah",
+              "country": "Saudi Arabia"
+            }
+          },
+          "date": "2025-04-20",
+          "time": "17:00:00Z",
+          "PitStops": [
+            {
+              "driverId": "hamilton",
+              "lap": "23",
+              "stop": "1",
+              "time": "20:43:22",
+              "duration": "20.144"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

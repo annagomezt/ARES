@@ -1,0 +1,748 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/20/drivers/norris/laps.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "71",
+    "RaceTable": {
+      "season": "2025",
+      "round": "20",
+      "driverId": "norris",
+      "Races": [
+        {
+          "season": "2025",
+          "round": "20",
+          "url": "https://en.wikipedia.org/wiki/2025_Mexico_City_Grand_Prix",
+          "raceName": "Mexico City Grand Prix",
+          "Circuit": {
+            "circuitId": "rodriguez",
+            "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
+            "circuitName": "Autódromo Hermanos Rodríguez",
+            "Location": {
+              "lat": "19.4042",
+              "long": "-99.0907",
+              "locality": "Mexico City",
+              "country": "Mexico"
+            }
+          },
+          "date": "2025-10-26",
+          "time": "20:00:00Z",
+          "Laps": [
+            {
+              "number": "1",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:24.735"
+                }
+              ]
+            },
+            {
+              "number": "2",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:23.146"
+                }
+              ]
+            },
+            {
+              "number": "3",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.588"
+                }
+              ]
+            },
+            {
+              "number": "4",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.450"
+                }
+              ]
+            },
+            {
+              "number": "5",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.404"
+                }
+              ]
+            },
+            {
+              "number": "6",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.508"
+                }
+              ]
+            },
+            {
+              "number": "7",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.560"
+                }
+              ]
+            },
+            {
+              "number": "8",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.382"
+                }
+              ]
+            },
+            {
+              "number": "9",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.337"
+                }
+              ]
+            },
+            {
+              "number": "10",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.397"
+                }
+              ]
+            },
+            {
+              "number": "11",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.449"
+                }
+              ]
+            },
+            {
+              "number": "12",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.418"
+                }
+              ]
+            },
+            {
+              "number": "13",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.217"
+                }
+              ]
+            },
+            {
+              "number": "14",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.136"
+                }
+              ]
+            },
+            {
+              "number": "15",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.076"
+                }
+              ]
+            },
+            {
+              "number": "16",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.129"
+                }
+              ]
+            },
+            {
+              "number": "17",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.276"
+                }
+              ]
+            },
+            {
+              "number": "18",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.644"
+                }
+              ]
+            },
+            {
+              "number": "19",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.405"
+                }
+              ]
+            },
+            {
+              "number": "20",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.306"
+                }
+              ]
+            },
+            {
+              "number": "21",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.237"
+                }
+              ]
+            },
+            {
+              "number": "22",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.372"
+                }
+              ]
+            },
+            {
+              "number": "23",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.713"
+                }
+              ]
+            },
+            {
+              "number": "24",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.599"
+                }
+              ]
+            },
+            {
+              "number": "25",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.658"
+                }
+              ]
+            },
+            {
+              "number": "26",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.813"
+                }
+              ]
+            },
+            {
+              "number": "27",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.952"
+                }
+              ]
+            },
+            {
+              "number": "28",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.762"
+                }
+              ]
+            },
+            {
+              "number": "29",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.705"
+                }
+              ]
+            },
+            {
+              "number": "30",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.793"
+                }
+              ]
+            },
+            {
+              "number": "31",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:23.121"
+                }
+              ]
+            },
+            {
+              "number": "32",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:23.228"
+                }
+              ]
+            },
+            {
+              "number": "33",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:23.304"
+                }
+              ]
+            },
+            {
+              "number": "34",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:26.035"
+                }
+              ]
+            },
+            {
+              "number": "35",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:41.386"
+                }
+              ]
+            },
+            {
+              "number": "36",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.205"
+                }
+              ]
+            },
+            {
+              "number": "37",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.999"
+                }
+              ]
+            },
+            {
+              "number": "38",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:20.864"
+                }
+              ]
+            },
+            {
+              "number": "39",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.588"
+                }
+              ]
+            },
+            {
+              "number": "40",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.523"
+                }
+              ]
+            },
+            {
+              "number": "41",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.694"
+                }
+              ]
+            },
+            {
+              "number": "42",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.487"
+                }
+              ]
+            },
+            {
+              "number": "43",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.531"
+                }
+              ]
+            },
+            {
+              "number": "44",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.553"
+                }
+              ]
+            },
+            {
+              "number": "45",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:20.764"
+                }
+              ]
+            },
+            {
+              "number": "46",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.260"
+                }
+              ]
+            },
+            {
+              "number": "47",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.248"
+                }
+              ]
+            },
+            {
+              "number": "48",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.568"
+                }
+              ]
+            },
+            {
+              "number": "49",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.182"
+                }
+              ]
+            },
+            {
+              "number": "50",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.448"
+                }
+              ]
+            },
+            {
+              "number": "51",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.380"
+                }
+              ]
+            },
+            {
+              "number": "52",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.096"
+                }
+              ]
+            },
+            {
+              "number": "53",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.264"
+                }
+              ]
+            },
+            {
+              "number": "54",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.294"
+                }
+              ]
+            },
+            {
+              "number": "55",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.613"
+                }
+              ]
+            },
+            {
+              "number": "56",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.690"
+                }
+              ]
+            },
+            {
+              "number": "57",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.383"
+                }
+              ]
+            },
+            {
+              "number": "58",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.781"
+                }
+              ]
+            },
+            {
+              "number": "59",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.515"
+                }
+              ]
+            },
+            {
+              "number": "60",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.588"
+                }
+              ]
+            },
+            {
+              "number": "61",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.786"
+                }
+              ]
+            },
+            {
+              "number": "62",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.714"
+                }
+              ]
+            },
+            {
+              "number": "63",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.861"
+                }
+              ]
+            },
+            {
+              "number": "64",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.062"
+                }
+              ]
+            },
+            {
+              "number": "65",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:22.150"
+                }
+              ]
+            },
+            {
+              "number": "66",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.311"
+                }
+              ]
+            },
+            {
+              "number": "67",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.600"
+                }
+              ]
+            },
+            {
+              "number": "68",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.507"
+                }
+              ]
+            },
+            {
+              "number": "69",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:21.620"
+                }
+              ]
+            },
+            {
+              "number": "70",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:29.224"
+                }
+              ]
+            },
+            {
+              "number": "71",
+              "Timings": [
+                {
+                  "driverId": "norris",
+                  "position": "1",
+                  "time": "1:42.980"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/4/drivers/hamilton/pitstops.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "2",
+    "RaceTable": {
+      "season": "2025",
+      "round": "4",
+      "driverId": "hamilton",
+      "Races": [
+        {
+          "season": "2025",
+          "round": "4",
+          "url": "https://en.wikipedia.org/wiki/2025_Bahrain_Grand_Prix",
+          "raceName": "Bahrain Grand Prix",
+          "Circuit": {
+            "circuitId": "bahrain",
+            "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit",
+            "circuitName": "Bahrain International Circuit",
+            "Location": {
+              "lat": "26.0325",
+              "long": "50.5106",
+              "locality": "Sakhir",
+              "country": "Bahrain"
+            }
+          },
+          "date": "2025-04-13",
+          "time": "15:00:00Z",
+          "PitStops": [
+            {
+              "driverId": "hamilton",
+              "lap": "17",
+              "stop": "1",
+              "time": "18:32:01",
+              "duration": "24.340"
+            },
+            {
+              "driverId": "hamilton",
+              "lap": "32",
+              "stop": "2",
+              "time": "18:57:05",
+              "duration": "24.350"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

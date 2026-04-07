@@ -1,0 +1,9 @@
+{
+  "saved_at_utc": "2026-03-16T15:56:51.376890+00:00",
+  "url": "https://api.jolpi.ca/ergast/f1/2025/1/drivers/piastri/pitstops.json",
+  "params": {
+    "limit": 2000,
+    "offset": 0
+  },
+  "status": 200
+}

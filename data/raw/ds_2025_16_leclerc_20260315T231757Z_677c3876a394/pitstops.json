@@ -1,0 +1,45 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/16/drivers/leclerc/pitstops.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "1",
+    "RaceTable": {
+      "season": "2025",
+      "round": "16",
+      "driverId": "leclerc",
+      "Races": [
+        {
+          "season": "2025",
+          "round": "16",
+          "url": "https://en.wikipedia.org/wiki/2025_Italian_Grand_Prix",
+          "raceName": "Italian Grand Prix",
+          "Circuit": {
+            "circuitId": "monza",
+            "url": "https://en.wikipedia.org/wiki/Monza_Circuit",
+            "circuitName": "Autodromo Nazionale di Monza",
+            "Location": {
+              "lat": "45.6156",
+              "long": "9.28111",
+              "locality": "Monza",
+              "country": "Italy"
+            }
+          },
+          "date": "2025-09-07",
+          "time": "13:00:00Z",
+          "PitStops": [
+            {
+              "driverId": "leclerc",
+              "lap": "33",
+              "stop": "1",
+              "time": "15:49:40",
+              "duration": "24.235"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

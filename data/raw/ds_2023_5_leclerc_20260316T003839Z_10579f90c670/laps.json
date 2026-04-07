@@ -1,0 +1,608 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2023/5/drivers/leclerc/laps.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "57",
+    "RaceTable": {
+      "season": "2023",
+      "round": "5",
+      "driverId": "leclerc",
+      "Races": [
+        {
+          "season": "2023",
+          "round": "5",
+          "url": "https://en.wikipedia.org/wiki/2023_Miami_Grand_Prix",
+          "raceName": "Miami Grand Prix",
+          "Circuit": {
+            "circuitId": "miami",
+            "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
+            "circuitName": "Miami International Autodrome",
+            "Location": {
+              "lat": "25.9581",
+              "long": "-80.2389",
+              "locality": "Miami",
+              "country": "USA"
+            }
+          },
+          "date": "2023-05-07",
+          "time": "19:30:00Z",
+          "Laps": [
+            {
+              "number": "1",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:40.402",
+                  "position": "6"
+                }
+              ]
+            },
+            {
+              "number": "2",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:34.620",
+                  "position": "6"
+                }
+              ]
+            },
+            {
+              "number": "3",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:34.906",
+                  "position": "6"
+                }
+              ]
+            },
+            {
+              "number": "4",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:34.830",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "5",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.426",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "6",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.619",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "7",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.274",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "8",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.300",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "9",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.315",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "10",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.322",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "11",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.876",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "12",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.063",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "13",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:34.593",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "14",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.747",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "15",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.435",
+                  "position": "6"
+                }
+              ]
+            },
+            {
+              "number": "16",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.350",
+                  "position": "6"
+                }
+              ]
+            },
+            {
+              "number": "17",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:37.645",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "18",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:48.229",
+                  "position": "15"
+                }
+              ]
+            },
+            {
+              "number": "19",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.391",
+                  "position": "15"
+                }
+              ]
+            },
+            {
+              "number": "20",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.826",
+                  "position": "15"
+                }
+              ]
+            },
+            {
+              "number": "21",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.034",
+                  "position": "15"
+                }
+              ]
+            },
+            {
+              "number": "22",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.792",
+                  "position": "15"
+                }
+              ]
+            },
+            {
+              "number": "23",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.582",
+                  "position": "14"
+                }
+              ]
+            },
+            {
+              "number": "24",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.038",
+                  "position": "14"
+                }
+              ]
+            },
+            {
+              "number": "25",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.612",
+                  "position": "14"
+                }
+              ]
+            },
+            {
+              "number": "26",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.670",
+                  "position": "14"
+                }
+              ]
+            },
+            {
+              "number": "27",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.479",
+                  "position": "13"
+                }
+              ]
+            },
+            {
+              "number": "28",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.484",
+                  "position": "13"
+                }
+              ]
+            },
+            {
+              "number": "29",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.510",
+                  "position": "13"
+                }
+              ]
+            },
+            {
+              "number": "30",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.238",
+                  "position": "13"
+                }
+              ]
+            },
+            {
+              "number": "31",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.911",
+                  "position": "13"
+                }
+              ]
+            },
+            {
+              "number": "32",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.062",
+                  "position": "13"
+                }
+              ]
+            },
+            {
+              "number": "33",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.585",
+                  "position": "12"
+                }
+              ]
+            },
+            {
+              "number": "34",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.550",
+                  "position": "12"
+                }
+              ]
+            },
+            {
+              "number": "35",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.734",
+                  "position": "12"
+                }
+              ]
+            },
+            {
+              "number": "36",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.833",
+                  "position": "11"
+                }
+              ]
+            },
+            {
+              "number": "37",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:33.652",
+                  "position": "11"
+                }
+              ]
+            },
+            {
+              "number": "38",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.262",
+                  "position": "9"
+                }
+              ]
+            },
+            {
+              "number": "39",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.386",
+                  "position": "9"
+                }
+              ]
+            },
+            {
+              "number": "40",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.105",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "41",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.977",
+                  "position": "8"
+                }
+              ]
+            },
+            {
+              "number": "42",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.768",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "43",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.577",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "44",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.831",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "45",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.683",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "46",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.105",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "47",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.987",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "48",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.732",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "49",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.891",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "50",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.170",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "51",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.777",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "52",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.532",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "53",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.265",
+                  "position": "6"
+                }
+              ]
+            },
+            {
+              "number": "54",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:32.353",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "55",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.832",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "56",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.627",
+                  "position": "7"
+                }
+              ]
+            },
+            {
+              "number": "57",
+              "Timings": [
+                {
+                  "driverId": "leclerc",
+                  "time": "1:31.434",
+                  "position": "7"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

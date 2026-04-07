@@ -1,0 +1,71 @@
+{
+  "dataset_id": "ds_2025_1_norris_20260316T002022Z_4657997e696b",
+  "created_at_utc": "2026-03-16T00:20:24.653273+00:00",
+  "status": "ok",
+  "source_manifest": {
+    "dataset_id": "ds_2025_1_norris_20260316T002022Z_4657997e696b",
+    "created_at_utc": "2026-03-16T00:20:24.113895+00:00",
+    "source": {
+      "service": "jolpica-f1 (Ergast-compatible)",
+      "base_url": "https://api.jolpi.ca/ergast/f1",
+      "endpoints": {
+        "laps": "https://api.jolpi.ca/ergast/f1/2025/1/drivers/norris/laps.json",
+        "pitstops": "https://api.jolpi.ca/ergast/f1/2025/1/drivers/norris/pitstops.json"
+      }
+    },
+    "parameters": {
+      "season": 2025,
+      "round": 1,
+      "driver_id": "norris"
+    },
+    "raw_files": {
+      "laps_json": "laps.json",
+      "pitstops_json": "pitstops.json"
+    },
+    "raw_summary": {
+      "laps_races_found": 1,
+      "pitstops_races_found": 1,
+      "laps_count": 57,
+      "pitstops_count": 5
+    },
+    "notes": [
+      "Raw data stored without transformation for auditability.",
+      "Further processing will be stored under data/processed/<dataset_id>/"
+    ]
+  },
+  "processing_policy": {
+    "name": "Policy B",
+    "steps": [
+      "Remove pit-in (lap=L) and pit-out (lap=L+1) for each pit stop lap L",
+      "Remove outliers per stint using upper bound Q3 + 1.5*IQR",
+      "Remove event-like laps using threshold med + k*IQR with consecutive run constraint"
+    ],
+    "event_detection_params": {
+      "k": 2.0,
+      "min_run": 2
+    },
+    "rolling_window": 3
+  },
+  "row_counts": {
+    "before": 57,
+    "after_clean": 46,
+    "removed_pit_in_out": 8,
+    "removed_outliers_iqr": 3,
+    "removed_event_laps": 0
+  },
+  "outputs": {
+    "laps_processed_csv": "laps_processed.csv"
+  },
+  "schema": [
+    "lap",
+    "lap_time_s",
+    "stint",
+    "lap_in_stint",
+    "is_event",
+    "delta_prev_lap_s",
+    "rolling_mean_s",
+    "rolling_std_s",
+    "zscore_stint_pace",
+    "stint_age_ratio"
+  ]
+}

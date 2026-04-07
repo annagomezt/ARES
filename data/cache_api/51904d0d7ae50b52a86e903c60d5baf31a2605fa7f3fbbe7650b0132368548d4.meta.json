@@ -1,0 +1,9 @@
+{
+  "saved_at_utc": "2026-03-16T19:35:48.051062+00:00",
+  "url": "https://api.jolpi.ca/ergast/f1/2025/4/drivers/hamilton/laps.json",
+  "params": {
+    "limit": 5000,
+    "offset": 0
+  },
+  "status": 200
+}

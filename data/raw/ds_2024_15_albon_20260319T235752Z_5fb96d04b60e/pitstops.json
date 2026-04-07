@@ -1,0 +1,52 @@
+{
+  "MRData": {
+    "xmlns": "",
+    "series": "f1",
+    "url": "https://api.jolpi.ca/ergast/f1/2024/15/drivers/albon/pitstops.json",
+    "limit": "100",
+    "offset": "0",
+    "total": "2",
+    "RaceTable": {
+      "season": "2024",
+      "round": "15",
+      "driverId": "albon",
+      "Races": [
+        {
+          "season": "2024",
+          "round": "15",
+          "url": "https://en.wikipedia.org/wiki/2024_Dutch_Grand_Prix",
+          "raceName": "Dutch Grand Prix",
+          "Circuit": {
+            "circuitId": "zandvoort",
+            "url": "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
+            "circuitName": "Circuit Park Zandvoort",
+            "Location": {
+              "lat": "52.3888",
+              "long": "4.54092",
+              "locality": "Zandvoort",
+              "country": "Netherlands"
+            }
+          },
+          "date": "2024-08-25",
+          "time": "13:00:00Z",
+          "PitStops": [
+            {
+              "driverId": "albon",
+              "lap": "12",
+              "stop": "1",
+              "time": "15:18:56",
+              "duration": "21.258"
+            },
+            {
+              "driverId": "albon",
+              "lap": "54",
+              "stop": "2",
+              "time": "16:13:00",
+              "duration": "21.016"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
