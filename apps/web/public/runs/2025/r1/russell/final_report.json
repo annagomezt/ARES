@@ -1,0 +1,316 @@
+{
+  "generated_at_utc": "2026-03-20T00:28:45.256589+00:00",
+  "dataset": {
+    "dataset_id": "ds_2025_1_russell_20260320T002833Z_c19331c13e7f",
+    "parameters": {
+      "season": 2025,
+      "round": 1,
+      "driver_id": "russell"
+    },
+    "raw_summary": {
+      "laps_races_found": 1,
+      "pitstops_races_found": 1,
+      "laps_count": 57,
+      "pitstops_count": 5
+    },
+    "processing_row_counts": {
+      "before": 57,
+      "after_clean": 46,
+      "removed_pit_in_out": 8,
+      "removed_outliers_iqr": 3,
+      "removed_event_laps": 0
+    },
+    "processing_policy": {
+      "name": "Policy B",
+      "steps": [
+        "Remove pit-in (lap=L) and pit-out (lap=L+1) for each pit stop lap L",
+        "Remove outliers per stint using upper bound Q3 + 1.5*IQR",
+        "Remove event-like laps using threshold med + k*IQR with consecutive run constraint"
+      ],
+      "event_detection_params": {
+        "k": 2.0,
+        "min_run": 2
+      },
+      "rolling_window": 3
+    }
+  },
+  "model": {
+    "model_version": "model_random_forest_20260320T002839Z",
+    "selected_model": "random_forest",
+    "dummy_summary": {
+      "mae_mean": 14.356695658168992,
+      "mae_std": 12.416923110559116,
+      "rmse_mean": 16.267532562365638,
+      "rmse_std": 14.626593697876114,
+      "r2_mean": -19.013177352521843,
+      "r2_std": 15.661586530871652
+    },
+    "rf_summary": {
+      "mae_mean": 10.093073809875506,
+      "mae_std": 10.66606915660719,
+      "rmse_mean": 12.988866742434748,
+      "rmse_std": 13.070176754312872,
+      "r2_mean": -7.2580249824973055,
+      "r2_std": 5.5416472604215
+    },
+    "features": [
+      "lap",
+      "stint",
+      "lap_in_stint",
+      "delta_prev_lap_s",
+      "rolling_mean_s",
+      "rolling_std_s",
+      "zscore_stint_pace",
+      "stint_age_ratio"
+    ]
+  },
+  "simulation": {
+    "sim_version": "sim_mc_20260320T002843Z",
+    "N": 20000,
+    "seed": 42,
+    "alpha": 0.35,
+    "decision_rule": "score = p50 + alpha*(p90-p50) [nominal scenario]",
+    "recommended_strategy": "S1_one_stop_optimized",
+    "top3": [
+      {
+        "strategy": "S1_one_stop_optimized",
+        "mean": 4039.3787556346506,
+        "std": 114.32598374909303,
+        "p50": 4038.602461618516,
+        "p90": 4188.159159561141,
+        "min": 3599.291066880952,
+        "max": 4541.33234515194,
+        "score": 4090.9473058984345
+      },
+      {
+        "strategy": "S2_two_stop",
+        "mean": 4058.775530714977,
+        "std": 112.32482663123028,
+        "p50": 4057.1982449461484,
+        "p90": 4203.2683754684995,
+        "min": 3650.0146999934573,
+        "max": 4519.683227473329,
+        "score": 4108.322790628971
+      }
+    ],
+    "pit_optimizer": {
+      "window": {
+        "start": 11,
+        "end": 46,
+        "total_laps": 57
+      },
+      "best_pit_lap": 20,
+      "best_score": 4080.239291714323,
+      "best_p50": 4029.0536280577253,
+      "best_p90": 4175.29838136229,
+      "curve": {
+        "lap": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "score": [
+          4083.200864852349,
+          4104.500250974347,
+          4081.177762909989,
+          4089.4709773773584,
+          4091.1420132012327,
+          4096.53348116652,
+          4089.6592071004393,
+          4090.190687900515,
+          4089.5403129601755,
+          4080.239291714323,
+          4090.3593430103847,
+          4089.122410481827,
+          4084.7171139789557,
+          4090.483150784972,
+          4089.6784020821715,
+          4088.6866608577425,
+          4087.660113195438,
+          4086.768791928541,
+          4092.0210125454123,
+          4089.6400487617416,
+          4090.667426074834,
+          4086.5600589704227,
+          4090.5535371552446,
+          4091.4748442560276,
+          4085.3016551845108,
+          4091.7086022543263,
+          4088.36022217112,
+          4096.616178626757,
+          4087.4412460186345,
+          4089.933524035889,
+          4088.9380478476487,
+          4087.3689606582816,
+          4083.2954611276946,
+          4090.072580774792,
+          4092.326748834406,
+          4082.352168793221
+        ],
+        "p50": [
+          4031.005034327178,
+          4049.807250318855,
+          4026.7308001937963,
+          4034.47498852968,
+          4040.8926514551176,
+          4045.2642188837126,
+          4037.449625377174,
+          4037.5222788002484,
+          4035.918447373365,
+          4029.0536280577253,
+          4037.5089736088594,
+          4036.8211603941527,
+          4031.0892278386186,
+          4035.8806078098587,
+          4035.876874561691,
+          4036.21925367581,
+          4032.792768464242,
+          4033.6498634811396,
+          4040.8710014422677,
+          4035.728351726927,
+          4036.0720409413443,
+          4032.759734609116,
+          4040.427673787355,
+          4040.961075406084,
+          4032.092586770912,
+          4037.008840713026,
+          4040.726426077371,
+          4044.9380019328005,
+          4036.288189831389,
+          4038.3256805905326,
+          4039.5431498953326,
+          4032.894976741774,
+          4031.0070424990035,
+          4037.5870338862856,
+          4038.0114320183293,
+          4030.658565076834
+        ],
+        "p90": [
+          4180.13597868481,
+          4206.072966477404,
+          4182.29355081149,
+          4191.606385237333,
+          4184.462256444018,
+          4191.747825406019,
+          4186.619858872218,
+          4188.003447658153,
+          4189.123777621396,
+          4175.29838136229,
+          4188.5100290417895,
+          4186.253303501793,
+          4184.311759668153,
+          4191.88787345304,
+          4189.5955246202075,
+          4186.126131338475,
+          4189.556610553374,
+          4185.418230473714,
+          4187.013890308395,
+          4189.761771826397,
+          4192.0588556084585,
+          4186.474947069993,
+          4183.644426267039,
+          4185.286129263065,
+          4184.118496524052,
+          4193.293873688169,
+          4176.822986345225,
+          4192.589935344103,
+          4182.4397789378045,
+          4185.776661862979,
+          4180.671429759093,
+          4188.534930788938,
+          4180.402524295263,
+          4187.545739282019,
+          4193.198051492834,
+          4178.354575695083
+        ]
+      }
+    },
+    "safety_car_model": {
+      "scenarios": {
+        "clear": 0.0,
+        "nominal": 0.12,
+        "high_sc": 0.3
+      },
+      "duration_laps": 6,
+      "penalty_per_lap_s": 3.0
+    },
+    "sc_summary": {
+      "nominal_prob": 0.12,
+      "clear_prob": 0.0,
+      "high_prob": 0.3,
+      "duration_laps": 6,
+      "penalty_per_lap_s": 3.0
+    },
+    "tyre_plan": {
+      "mode": "auto_heuristic",
+      "start_compound": "MEDIUM",
+      "stints": [
+        {
+          "stint": 1,
+          "compound": "MEDIUM",
+          "laps": 19
+        },
+        {
+          "stint": 2,
+          "compound": "HARD",
+          "laps": null
+        }
+      ],
+      "pit_reference": {
+        "best_pit_lap": 20,
+        "window": {
+          "start": 11,
+          "end": 46,
+          "total_laps": 57
+        }
+      },
+      "assumptions": {
+        "data_limitations": "Sem dados oficiais consistentes de composto por stint na fonte pública; recomendação heurística.",
+        "mapping": "SOFT/MEDIUM/HARD genéricos; não representa C1/C2/C3 reais."
+      },
+      "notes": [
+        "1-stop prioriza estabilidade e stint final longo (Hard)."
+      ]
+    }
+  },
+  "artifacts": {
+    "decision_report": "C:\\Users\\annag\\ARES_TCC_V6\\reports\\decisions\\ds_2025_1_russell_20260320T002833Z_c19331c13e7f\\sim_mc_20260320T002843Z\\decision_report.json",
+    "simulation_results": "C:\\Users\\annag\\ARES_TCC_V6\\reports\\decisions\\ds_2025_1_russell_20260320T002833Z_c19331c13e7f\\sim_mc_20260320T002843Z\\simulation_results.json",
+    "mc_hist_png": "C:\\Users\\annag\\ARES_TCC_V6\\reports\\figures\\ds_2025_1_russell_20260320T002833Z_c19331c13e7f\\sim_mc_20260320T002843Z\\mc_hist.png",
+    "mc_box_png": "C:\\Users\\annag\\ARES_TCC_V6\\reports\\figures\\ds_2025_1_russell_20260320T002833Z_c19331c13e7f\\sim_mc_20260320T002843Z\\mc_box.png",
+    "pit_optimizer_png": "C:\\Users\\annag\\ARES_TCC_V6\\reports\\figures\\ds_2025_1_russell_20260320T002833Z_c19331c13e7f\\sim_mc_20260320T002843Z\\pit_optimizer_score.png"
+  }
+}

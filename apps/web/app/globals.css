@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --background: #05070b;
+  --background-soft: #0a0f17;
+  --foreground: #f5f7fa;
+  --muted: #9aa4b2;
+  --card: rgba(255, 255, 255, 0.03);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --orange-glow: rgba(255, 128, 0, 0.16);
+  --blue-glow: rgba(59, 130, 246, 0.12);
+  --violet-glow: rgba(139, 92, 246, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(circle at 12% 0%, var(--orange-glow), transparent 26%),
+    radial-gradient(circle at 88% 8%, var(--blue-glow), transparent 24%),
+    radial-gradient(circle at 70% 100%, var(--violet-glow), transparent 22%),
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.035), transparent 32%),
+    linear-gradient(180deg, #07101a 0%, #05070b 30%, #04060b 65%, #02040a 100%);
+  background-attachment: fixed;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-color: var(--card-border);
+}
+
+::selection {
+  background: rgba(255, 128, 0, 0.28);
+  color: #ffffff;
+}
+
+.font-orbitron {
+  font-family: var(--font-orbitron), sans-serif;
+}
+
+/* Corrige wrappers internos do Next que às vezes geram overflow lateral */
+body > div,
+[data-nextjs-scroll-focus-boundary] {
+  max-width: 100%;
+}
+
+img,
+svg,
+canvas,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
